@@ -1,1 +1,19 @@
-[]
+[
+    {
+        "id": 2,
+        "nome": "Garrafa",
+        "categoria": "Acessório",
+        "descricao": "Garrafa azul de plástico",
+        "local": "Biblioteca",
+        "data": "22/07",
+        "tipo": "perdido"
+    },
+    {
+        "nome": "Estojo",
+        "categoria": "Material escolar",
+        "descricao": "Estojo azul com ziper",
+        "local": "Biblioteca",
+        "data": "20/05",
+        "tipo": "encontrado"
+    }
+]
