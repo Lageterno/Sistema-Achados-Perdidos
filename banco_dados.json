@@ -1,19 +1,90 @@
 [
     {
-        "id": 2,
-        "nome": "Garrafa",
-        "categoria": "Acessório",
-        "descricao": "Garrafa azul de plástico",
+        "nome": "Caderno",
+        "categoria": "Material escolar",
+        "descricao": "Roxo de 10 matérias",
         "local": "Biblioteca",
-        "data": "22/07",
+        "data": "23/11/2026",
         "tipo": "perdido"
     },
     {
-        "nome": "Estojo",
-        "categoria": "Material escolar",
-        "descricao": "Estojo azul com ziper",
+        "nome": "Fone de ouvido",
+        "categoria": "Eletrônico",
+        "descricao": "Fone de ouvido bluetooth preto, com estojo de carregamento e pequenos detalhes prateados",
         "local": "Biblioteca",
-        "data": "20/05",
+        "data": "25/11/2026",
+        "tipo": "perdido"
+    },
+    {
+        "nome": "Garrafa",
+        "categoria": "Utensílio pessoal",
+        "descricao": "Garrafa térmica azul de aproximadamente 500ml, com tampa rosqueável e uma pequena marca branca na lateral",
+        "local": "Sala 05",
+        "data": "23/11/2026",
+        "tipo": "perdido"
+    },
+    {
+        "nome": "Mochila",
+        "categoria": "Material escolar",
+        "descricao": "Mochila preta com detalhes vermelhos, dois bolsos laterais e um compartimento frontal com zíper",
+        "local": "Cantina",
+        "data": "11/10/2026",
+        "tipo": "perdido"
+    },
+    {
+        "nome": "Carteira",
+        "categoria": "Acessório pessoal",
+        "descricao": "Carteira de couro sintético marrom e algumas divisórias internas",
+        "local": "Pátio",
+        "data": "13/11/2026",
+        "tipo": "perdido"
+    },
+    {
+        "nome": "Fone de ouvido",
+        "categoria": "Eletrônico",
+        "descricao": "Fone de ouvido com fio branco, com ponteiras de silicone e uma pequena bolsa de tecido para armazenamento",
+        "local": "Sala de aula",
+        "data": "30/11/2026",
         "tipo": "encontrado"
+    },
+    {
+        "nome": "Garrafa",
+        "categoria": "Utensílio pessoal",
+        "descricao": "Garrafa plástica transparente de aproximadamente 700ml, com tampa verde, alça para transporte e algumas marcas de uso",
+        "local": "Quadra",
+        "data": "26/11/2026",
+        "tipo": "encontrado"
+    },
+    {
+        "nome": "Mochila",
+        "categoria": "Material escolar",
+        "descricao": "Mochila azul-marinho com três compartimentos, zíperes pretos e um pequeno chaveiro preso ao bolso frontal",
+        "local": "Biblioteca",
+        "data": "01/12/2026",
+        "tipo": "encontrado"
+    },
+    {
+        "nome": "Guarda-chuva",
+        "categoria": "Acessório pessoal",
+        "descricao": "Guarda-chuva preto, de tamanho médio com cabo de madeira, abertura manual e uma pequena etiqueta na parte interna",
+        "local": "Entrada do campus",
+        "data": "22/10/2026",
+        "tipo": "encontrado"
+    },
+    {
+        "nome": "Óculos",
+        "categoria": "Acessório pessoal",
+        "descricao": "óculos de grau com armação preta retangular, hastes finas e pequenas marcas prateadas nas laterais",
+        "local": "Sala 03",
+        "data": "03/11/2026",
+        "tipo": "encontrado"
+    },
+    {
+        "nome": "Caneta",
+        "categoria": "Material escolar",
+        "descricao": "Caneta preta",
+        "local": "Biblioteca",
+        "data": "01/12/2026",
+        "tipo": "perdido"
     }
 ]

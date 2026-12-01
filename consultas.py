@@ -1,7 +1,7 @@
 import json
 
 # Lista os objetos por tipo
-def listar_objetos(tipo=None):
+def listar_objetos(tipo):
     
     # Carrega os objetos cadastrados
     with open("banco_dados.json", "r", encoding="utf-8") as arquivo:
@@ -9,19 +9,16 @@ def listar_objetos(tipo=None):
 
     if tipo == "perdido":
         titulo = "OBJETOS PERDIDOS"
-    elif tipo == "encontrado":
-        titulo = "OBJETOS ENCONTRADOS"
     else:
-        titulo = "TODOS OS OBJETOS"
+        titulo = "OBJETOS ENCONTRADOS"
 
     print(f"\n=== {titulo} ===")
 
     # Filtra os objetos pelo tipo
-    if tipo is not None:
-        objetos = [
-            objeto for objeto in objetos
-            if objeto["tipo"].lower() == tipo
-        ]
+    objetos = [
+        objeto for objeto in objetos
+        if objeto["tipo"].lower() == tipo
+    ]
 
     if len(objetos) == 0:
         print("Nenhum objeto encontrado.")
@@ -42,13 +39,16 @@ def listar_objetos(tipo=None):
 
     print("-" * 80)
 
+
 # Lista os objetos perdidos
 def listar_perdidos():
     listar_objetos("perdido")
 
+
 # Lista os objetos encontrados
 def listar_encontrados():
     listar_objetos("encontrado")
+
 
 # Consulta um objeto pelo nome
 def consultar_objeto():
